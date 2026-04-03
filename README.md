@@ -6,6 +6,14 @@
 
 ![Banner](./images/Zuribanner2.jpg)
 
+### 🌌 Prueba de Concepto: Card Interactiva
+<div align="center">
+
+  ![Hover Test](./proyecto_test.svg)
+
+  <p><i>Pasa el mouse por encima para activar el GIF del gato coder 🐱⌨️</i></p>
+</div>
+
 _Transformando ideas en experiencias digitales de alto rendimiento._
 
 ---
