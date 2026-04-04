@@ -77,8 +77,8 @@ Desarrollador Full Stack enfocado en construir aplicaciones web funcionales, esc
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ZuriHZ&theme=radical&show_icons=true&hide_border=true&count_private=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ZuriHZ&theme=radical&hide_border=true&layout=compact)
+![GitHub Stats](https://zurihz-stats.vercel.app/api?username=ZuriHZ&theme=radical&show_icons=true&hide_border=true&count_private=true)
+![Top Languages](https://zurihz-stats.vercel.app/api/top-langs/?username=ZuriHZ&theme=radical&hide_border=true&layout=compact)
 
 <br/>
 
