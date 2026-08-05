@@ -108,7 +108,7 @@ Soy **Full Stack Developer** con pasión por construir aplicaciones web modernas
       <br/><br/>
       <code>CSS</code> <code>HTML</code> <code>GitHub Pages</code>
       <br/><br/>
-      <a href="https://zurihz.github.io/mixhzl.github.io/">🔗 Ver Proyecto</a>
+      <a href="https://hassamdev.vercel.app/es">🔗 Ver Proyecto</a>
     </td>
   </tr>
 </table>
